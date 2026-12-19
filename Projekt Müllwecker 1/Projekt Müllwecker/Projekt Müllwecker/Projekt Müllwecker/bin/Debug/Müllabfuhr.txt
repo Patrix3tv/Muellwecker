@@ -1,0 +1,36 @@
+Gelbe Tonne,11.12.2022
+Biomüll,11.12.2022
+Restmüll,31.12.2022
+Sondermüll,01.01.2023
+Biomüll,10.12.2022
+Altpapier,10.12.2022
+Sondermüll,14.12.2022
+Gelbe Tonne,14.12.2022
+Sondermüll,24.12.2022
+Sondermüll,24.12.2022
+Sondermüll,24.12.2022
+Sondermüll,24.12.2022
+Gelbe Tonne,08.12.2022
+Gelbe Tonne,08.12.2022
+Gelbe Tonne,08.12.2022
+Altpapier,16.12.2022
+Altpapier,17.12.2022
+Gelbe Tonne,17.12.2022
+Biomüll,23.12.2022
+Gelbe Tonne,23.12.2022
+Gelbe Tonne,23.12.2022
+Biomüll,24.12.2022
+Biomüll,24.12.2022
+Altpapier,24.12.2022
+Altpapier,19.12.2022
+Altpapier,19.12.2022
+Altpapier,23.12.2022
+Biomüll,23.12.2022
+Biomüll,23.12.2022
+Biomüll,23.12.2022
+Biomüll,23.12.2022
+Gelbe Tonne,23.12.2022
+Biomüll,05.01.2023
+Gelbe Tonne,05.01.2023
+Biomüll,05.01.2023
+Gelbe Tonne,05.01.2023

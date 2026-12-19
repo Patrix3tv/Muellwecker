@@ -1,0 +1,57 @@
+Z:\SWR Software\Jahr 2\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.exe.config
+Z:\SWR Software\Jahr 2\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.exe
+Z:\SWR Software\Jahr 2\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.pdb
+Z:\SWR Software\Jahr 2\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csprojAssemblyReference.cache
+Z:\SWR Software\Jahr 2\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt_Müllwecker.Form1.resources
+Z:\SWR Software\Jahr 2\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt_Müllwecker.Properties.Resources.resources
+Z:\SWR Software\Jahr 2\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.GenerateResource.cache
+Z:\SWR Software\Jahr 2\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.CoreCompileInputs.cache
+Z:\SWR Software\Jahr 2\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.exe
+Z:\SWR Software\Jahr 2\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.pdb
+F:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.exe.config
+F:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.exe
+F:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.pdb
+F:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.AssemblyReference.cache
+F:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt_Müllwecker.Form1.resources
+F:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt_Müllwecker.Properties.Resources.resources
+F:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.GenerateResource.cache
+F:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.CoreCompileInputs.cache
+F:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.exe
+F:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.pdb
+D:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.exe.config
+D:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.exe
+D:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.pdb
+D:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csprojAssemblyReference.cache
+D:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt_Müllwecker.Form1.resources
+D:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt_Müllwecker.Properties.Resources.resources
+D:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.GenerateResource.cache
+D:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.CoreCompileInputs.cache
+D:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.exe
+D:\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.pdb
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.exe.config
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.exe
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.pdb
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csprojAssemblyReference.cache
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt_Müllwecker.Form1.resources
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt_Müllwecker.Properties.Resources.resources
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.GenerateResource.cache
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.CoreCompileInputs.cache
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.exe
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.pdb
+C:\Users\Jan Hendrik\Downloads\Projekt Müllwecker (1)\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.AssemblyReference.cache
+C:\Users\Jan Hendrik\Downloads\Projekt Müllwecker (1)\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.exe
+C:\Users\Jan Hendrik\Downloads\Projekt Müllwecker (1)\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.pdb
+C:\Users\Jan Hendrik\Downloads\Projekt Müllwecker (1)\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.exe.config
+C:\Users\Jan Hendrik\Downloads\Projekt Müllwecker (1)\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.exe
+C:\Users\Jan Hendrik\Downloads\Projekt Müllwecker (1)\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\bin\Debug\Projekt Müllwecker.pdb
+C:\Users\Jan Hendrik\Downloads\Projekt Müllwecker (1)\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt_Müllwecker.Form1.resources
+C:\Users\Jan Hendrik\Downloads\Projekt Müllwecker (1)\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt_Müllwecker.Properties.Resources.resources
+C:\Users\Jan Hendrik\Downloads\Projekt Müllwecker (1)\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.GenerateResource.cache
+C:\Users\Jan Hendrik\Downloads\Projekt Müllwecker (1)\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.CoreCompileInputs.cache
+C:\Users\Jan Hendrik\Desktop\Projekt Müllwecker 1\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.AssemblyReference.cache
+C:\Users\Jan Hendrik\Desktop\Projekt Müllwecker 1\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt_Müllwecker.Form1.resources
+C:\Users\Jan Hendrik\Desktop\Projekt Müllwecker 1\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt_Müllwecker.Properties.Resources.resources
+C:\Users\Jan Hendrik\Desktop\Projekt Müllwecker 1\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.GenerateResource.cache
+C:\Users\Jan Hendrik\Desktop\Projekt Müllwecker 1\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.csproj.CoreCompileInputs.cache
+C:\Users\Jan Hendrik\Desktop\Projekt Müllwecker 1\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.exe
+C:\Users\Jan Hendrik\Desktop\Projekt Müllwecker 1\Projekt Müllwecker\Projekt Müllwecker\Projekt Müllwecker\obj\Debug\Projekt Müllwecker.pdb
